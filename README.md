@@ -80,6 +80,7 @@
 
 ### CLI & Development
 - [Create Cloudflare (C3)](https://developers.cloudflare.com/workers/wrangler/commands/#create-cloudflare-app) - Scaffolding CLI (`npm create cloudflare@latest`) for bootstrapping new Cloudflare apps with popular frameworks and bindings.
+- [Artificial Persona](https://artificialpersona.org) - Hosted MCP platform built on Cloudflare (Workers, DO, R2, KV, Vectorize) for shared memory, skills, drive files, and isolated tool connections across AI apps. MIT local edition included.
 - ⭐ [Wrangler GitHub Action](https://github.com/cloudflare/wrangler-action) - Official GitHub Action to deploy Workers automatically from your CI pipeline.
 - [Puppeteer](https://github.com/cloudflare/puppeteer) - Fork of Puppeteer Core optimized for Cloudflare Browser Workers with minimal size.
 - [Sandbox SDK](https://github.com/cloudflare/sandbox-sdk) - Library for spinning up sandboxed environments in Cloudflare Workers, allowing command execution and file management.
